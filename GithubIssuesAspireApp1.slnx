@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GithubIssuesAspireApp1.AppHost/GithubIssuesAspireApp1.AppHost.csproj" />
+  <Project Path="GithubIssuesAspireApp1.ServiceDefaults/GithubIssuesAspireApp1.ServiceDefaults.csproj" />
+</Solution>
